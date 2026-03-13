@@ -1,9 +1,15 @@
 .header {
+  background-color: white;
   display: flex;
-  height: 56px;
+  height: 57px;
   justify-content: space-between;
   border-bottom: 0.8px solid rgb(222, 222, 222);
-  margin-bottom: 24px;
+
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  z-index: 100;
 }
 
 .left-section {
@@ -34,7 +40,7 @@
 
 .search-bar {
   flex: 1;
-  height: 36.5px;
+  height: 40px;
   width: 0px;
   font-size: 16px;
   padding-left: 12px;
@@ -45,6 +51,7 @@
   border-style: solid;
   border-width: 1px;
   border-color: rgb(204, 204, 204);
+  box-shadow: inset 0px 1px 2px rgb(238, 238, 238);
 }
 
 .search-bar::placeholder{
@@ -92,13 +99,35 @@
   justify-content: space-between;
   align-items: center;
   width: 182px;
-  padding-right: 24px;
+  margin-right: 24px;
   flex-shrink: 0;
 }
 
 .right-section-icon {
   height: 24px;
   cursor: pointer;
+}
+
+.notifications-div {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.notifications-count {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: -3px;
+  right: -7px;
+  background-color: rgb(204, 0, 0);
+  color: white;
+  font-size: 10px;
+  padding: 1.5px 5px;
+  border-radius: 80px;
+  border: 2px solid white;
 }
 
 .my-channel-picture {

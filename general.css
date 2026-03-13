@@ -1,11 +1,47 @@
+* {
+  box-sizing: border-box;
+  font-family: Roboto, Arial;
+}
+
 body {
   margin: 0;
-
-  padding-bottom: 1000px;
+  padding-top: 81px;
+  padding-left: 96px;
+  padding-right: 24px;
+  height: 1055.16px;
 }
 
 p {
-  font-family: Roboto, Arial;
   margin-top: 0;
   margin-bottom: 0;
 }
+
+/* .overlay {
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100vw;
+} */
+
+/* .modal {
+  background-color: white;
+  width: 400px;
+  border-radius: 8px;
+
+  padding-left: 24px;
+  padding-bottom: 24px;
+}
+
+.modal-description {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.close-button {
+  padding: 4px 8px;
+} */

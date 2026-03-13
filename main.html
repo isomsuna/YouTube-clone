@@ -7,6 +7,7 @@
   <link rel="stylesheet" href="header.css"/>
   <link rel="stylesheet" href="video.css"/>
   <link rel="stylesheet" href="general.css"/>
+  <link rel="stylesheet" href="sidebar.css"/>
 
   <!-- Roboto from Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -33,15 +34,62 @@
     <div class="right-section">
       <img class="right-section-icon" src="header-icons/upload.svg"/>
       <img class="right-section-icon" src="header-icons/youtube-apps.svg"/>
-      <img class="right-section-icon" src="header-icons/notifications.svg"/>
+      <div class="notifications-div">
+        <img class="right-section-icon" src="header-icons/notifications.svg"/>
+        <div class="notifications-count">3</div>
+      </div>
+
       <img class="my-channel-picture" src="channel-pictures/my-channel.jpeg"/>
     </div>
   </div>
+
+  <div class="sidebar">
+    <div class="sidebar-link">
+      <img class="sidebar-icon" src="sidebar-icons/home.svg"/>
+      <p class="sidebar-icon-label">Home</p>
+    </div>
+    
+    <div class="sidebar-link">
+      <img class="sidebar-icon" src="sidebar-icons/explore.svg"/>
+      <p class="sidebar-icon-label">Explore</p>
+    </div>
+
+    <div class="sidebar-link">
+      <img class="sidebar-icon" src="sidebar-icons/subscriptions.svg"/>
+      <p class="sidebar-icon-label">Subscriptions</p>
+    </div>
+
+    <div class="sidebar-link">
+      <img class="sidebar-icon" src="sidebar-icons/originals.svg"/>
+      <p class="sidebar-icon-label">Originals</p>
+    </div>
+
+    <div class="sidebar-link">
+      <img class="sidebar-icon" src="sidebar-icons/youtube-music.svg"/>
+      <p class="sidebar-icon-label">YouTube Music</p>
+    </div>
+
+    <div class="sidebar-link">
+      <img class="sidebar-icon" src="sidebar-icons/library.svg"/>
+      <p class="sidebar-icon-label">Library</p>
+    </div>
+  </div>
+
+  <!-- <div class="overlay">
+    <div class="modal">
+      <h1>Modal Title</h1>
+      <p class="modal-description">
+        This is a modal
+      </p>
+      <button class="close-button">Close</button>
+    </div>
+  </div> -->
 
   <div class="video-grid">
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-1.webp"/>
+        <div class="video-time">14:20</div>
       </div>
 
       <div class="video-description-row">
@@ -68,6 +116,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-2.webp"/>
+        <div class="video-time">8:22</div>
       </div>
 
       <div class="video-description-row">
@@ -94,6 +143,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-3.webp"/>
+        <div class="video-time">9:13</div>
       </div>
 
       <div class="video-description-row">
@@ -117,9 +167,10 @@
       </div>
     </div>
 
-        <div class="video-preview">
+    <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-4.webp"/>
+        <div class="video-time">22:09</div>
       </div>
 
       <div class="video-description-row">
@@ -146,6 +197,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-5.webp"/>
+        <div class="video-time">11:17</div>
       </div>
 
       <div class="video-description-row">
@@ -172,6 +224,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-6.webp"/>
+        <div class="video-time">19:59</div>
       </div>
 
       <div class="video-description-row">
@@ -198,6 +251,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-7.webp"/>
+        <div class="video-time">10:13</div>
       </div>
 
       <div class="video-description-row">
@@ -224,6 +278,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-8.webp"/>
+        <div class="video-time">7:12</div>
       </div>
 
       <div class="video-description-row">
@@ -250,6 +305,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-9.webp"/>
+        <div class="video-time">13:17</div>
       </div>
 
       <div class="video-description-row">
@@ -276,6 +332,7 @@
     <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-10.webp"/>
+        <div class="video-time">7:53</div>
       </div>
 
       <div class="video-description-row">
@@ -299,9 +356,10 @@
       </div>
     </div>
 
-        <div class="video-preview">
+    <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-11.webp"/>
+        <div class="video-time">4:10</div>
       </div>
 
       <div class="video-description-row">
@@ -325,9 +383,10 @@
       </div>
     </div>
 
-        <div class="video-preview">
+    <div class="video-preview">
       <div class="video-thumbnail">
         <img class="thumbnail" src="thumbnails/thumbnail-12.webp"/>
+        <div class="video-time">4:51</div>
       </div>
 
       <div class="video-description-row">

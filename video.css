@@ -2,12 +2,32 @@
   display: grid;
   grid-template-columns: 1fr 1fr 1fr 1fr;
   column-gap: 16px;
-  row-gap: 40px;
+  row-gap: 42px;
+}
+
+.video-preview {
+  margin: 0;
 }
 
 .video-thumbnail {
   margin-bottom: 8px;
+  position: relative;
 }
+
+.video-time {
+  position: absolute;
+  bottom: 11px;
+  right: 4px;
+
+  background-color: rgba(0, 0, 0, 0.9);
+  color: white;
+
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px;
+  border-radius: 2px;
+}
+
 
 .thumbnail {
   width: 100%;
@@ -15,11 +35,11 @@
 
 .video-description-row {
   display: grid;
-  grid-template-columns: 53px 1fr;
+  grid-template-columns: 48px 1fr;
 }
 
 .channel-picture {
-  width: 40px;
+  width: 36px;
   border-radius: 20px;
 
   margin: 0;
