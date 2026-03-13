@@ -128,6 +128,7 @@
   padding: 1.5px 5px;
   border-radius: 80px;
   border: 2px solid white;
+  cursor: pointer;
 }
 
 .my-channel-picture {
